@@ -1,0 +1,18 @@
+[
+  {
+    "Task": "Frends.Files.Copy",
+    "Migrations": [
+      {
+        "Version": "3.0.0",
+        "Description": "Renamed failure handling options and added configurable failure behavior",
+        "Migration": [
+          {
+            "Type": "Copy",
+            "Source": "Options.ThrowErrorOnFail",
+            "Target": "Options.ThrowErrorOnFailure"
+          }
+        ]
+      }
+    ]
+  }
+]
