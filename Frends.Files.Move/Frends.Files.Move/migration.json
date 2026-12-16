@@ -14,7 +14,7 @@
           {
             "Type": "Set",
             "Target": "Options.ErrorMessageOnFailure",
-            "Value": "\"\""
+            "Value": ""
           },
           {
             "Type": "Set",
@@ -34,7 +34,7 @@
           {
             "Type": "Copy",
             "Source": "Options.Password",
-            "Target": "Connection.SourcePassword",
+            "Target": "Connection.SourcePassword"
           },
           {
             "Type": "Copy",

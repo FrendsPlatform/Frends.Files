@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.2.0] - 2026-12-16
+### Important
+- This package adds migration file (migration.json) for automatic migration. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
+
 ## [3.1.0] - 2026-10-14
 ### Changed
 - Update documentation
